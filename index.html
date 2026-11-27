@@ -1028,18 +1028,22 @@
     }
 
     .ceo-monogram {
-      width: 84px;
-      height: 84px;
+      width: 104px;
+      height: 104px;
       border-radius: 50%;
       border: 2px solid var(--gold);
       background: rgba(198, 151, 73, 0.12);
-      display: grid;
-      place-items: center;
-      font-family: var(--font-display);
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: var(--gold);
+      overflow: hidden;
+      display: block;
       margin-bottom: 1.5rem;
+    }
+
+    .ceo-monogram img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center top;
     }
 
     .ceo-card blockquote {
@@ -1793,7 +1797,9 @@
     <section id="about">
       <div class="container ceo-grid">
         <div class="ceo-card">
-          <div class="ceo-monogram">MJ</div>
+          <div class="ceo-monogram">
+            <img src="m.jpg" alt="Miracle Joshua — CEO, MIJORA'S COLLECTION" />
+          </div>
           <blockquote>
             "At MIJORA'S COLLECTION, quality is personal. Whether it's a sharp packet shirt for Monday morning, a
             vibrant wrapper for a celebration, or a timepiece that completes your look, we deliver excellence to every
@@ -2072,7 +2078,7 @@
         price: 22000,
         tag: "Authentic",
         desc: "Vibrant high-grade Nigerian wrapper fabric with rich wax print finish and lasting color.",
-        img: "images/hero-fashion.jpg"
+        img: "wrapper.jpg"
       },
       {
         id: 3,
