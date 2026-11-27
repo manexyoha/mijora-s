@@ -1,0 +1,2503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIJORA'S COLLECTION | Luxury Fashion, Wrappers, Footwear & Accessories — Kaduna</title>
+  <meta name="description"
+    content="MIJORA'S COLLECTION at Dokaje Street, Narayi, Kaduna. Shop quality clothes, wrappers, wrist watches, caps, t-shirts, packet shirts, slides, shoes, trousers, and bags. Nationwide delivery to all 36 states in Nigeria. CEO: Miracle Joshua." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FAF7F2;
+      --bg-sand: #F2ECE1;
+      --bg-dark: #14110F;
+      --bg-dark-soft: #1F1A17;
+      --surface: #FFFFFF;
+      --text-main: #1C1815;
+      --text-muted: #625850;
+      --text-light: #F7F3EC;
+      --gold: #C69749;
+      --gold-dark: #A6792F;
+      --terracotta: #8C4A27;
+      --emerald: #1A5E43;
+      --border: rgba(28, 24, 21, 0.1);
+      --border-strong: rgba(28, 24, 21, 0.2);
+      --shadow-sm: 0 4px 16px rgba(20, 17, 15, 0.05);
+      --shadow-md: 0 14px 36px rgba(20, 17, 15, 0.08);
+      --shadow-lg: 0 24px 56px rgba(20, 17, 15, 0.14);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: min(1220px, 92%);
+      margin-inline: auto;
+    }
+
+    /* Top Announcement Bar */
+    .topbar {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      font-size: 0.8rem;
+      letter-spacing: 0.03em;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid rgba(198, 151, 73, 0.25);
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 1.25rem;
+    }
+
+    .topbar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: rgba(247, 243, 236, 0.88);
+    }
+
+    .topbar-item strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .topbar-links a:hover {
+      color: var(--gold);
+    }
+
+    /* Header / Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--bg-dark), #3A2A1E);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      border: 1.5px solid var(--gold);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--text-main);
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--terracotta);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--gold-dark);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.35rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      background-color: #2B241F;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(166, 121, 47, 0.28);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(166, 121, 47, 0.36);
+    }
+
+    .btn-whatsapp {
+      background-color: #1A7F4B;
+      color: #FFFFFF;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #14673C;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--border-strong);
+      color: var(--text-main);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--bg-dark);
+      background-color: rgba(20, 17, 15, 0.04);
+    }
+
+    .bag-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.1rem;
+      border-radius: 999px;
+      background-color: var(--bg-sand);
+      border: 1px solid var(--border-strong);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-main);
+      transition: all 0.2s ease;
+    }
+
+    .bag-btn:hover {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+    }
+
+    .bag-count {
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background-color: var(--gold-dark);
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 700;
+      display: inline-grid;
+      place-items: center;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      padding: 0.5rem;
+      color: var(--text-main);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 3.5rem 0 4.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      right: -120px;
+      width: 460px;
+      height: 460px;
+      background: radial-gradient(circle, rgba(198, 151, 73, 0.16), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      background-color: var(--bg-sand);
+      border: 1px solid rgba(198, 151, 73, 0.35);
+      color: var(--terracotta);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(26, 94, 67, 0.2);
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.65rem, 5vw, 4.35rem);
+      line-height: 1.04;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-main);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--terracotta);
+      font-weight: 600;
+    }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      color: var(--text-muted);
+      max-width: 56ch;
+      margin-bottom: 1.85rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .highlight-box strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      color: var(--text-main);
+      line-height: 1.15;
+    }
+
+    .highlight-box span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      background-color: var(--bg-dark);
+      aspect-ratio: 4 / 4.6;
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-floating-card {
+      position: absolute;
+      left: -1.5rem;
+      bottom: 1.75rem;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.2rem;
+      box-shadow: var(--shadow-md);
+      max-width: 270px;
+    }
+
+    .hero-floating-card .label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-dark);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-floating-card p {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+
+    .hero-floating-card small {
+      display: block;
+      margin-top: 0.25rem;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* Section General */
+    section {
+      padding: 4.75rem 0;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-kicker {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 0.45rem;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.4vw, 2.9rem);
+      line-height: 1.1;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .section-desc {
+      max-width: 48ch;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* 10 Categories Showcase Strip */
+    .categories-section {
+      background-color: var(--bg-sand);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .category-pillars {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+    }
+
+    .pillar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.35rem 1.15rem;
+      text-align: left;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold);
+    }
+
+    .pillar-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background-color: var(--bg-sand);
+      color: var(--terracotta);
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+    }
+
+    .pillar-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.15;
+    }
+
+    .pillar-card p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .pillar-link {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* Editorial Visual Showcase */
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .lookbook-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4 / 3.2;
+      background-color: var(--bg-dark);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .lookbook-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .lookbook-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .lookbook-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(20, 17, 15, 0.86) 8%, rgba(20, 17, 15, 0.15) 60%, transparent);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.35rem;
+      color: #FFFFFF;
+    }
+
+    .lookbook-overlay span {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .lookbook-overlay h4 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-top: 0.2rem;
+    }
+
+    /* Interactive Product Catalog */
+    .catalog-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-pill {
+      padding: 0.5rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--bg-dark);
+      color: var(--text-main);
+    }
+
+    .filter-pill.active {
+      background-color: var(--bg-dark);
+      border-color: var(--bg-dark);
+      color: #FFFFFF;
+    }
+
+    .search-wrap {
+      position: relative;
+      min-width: 250px;
+      flex: 0 1 300px;
+    }
+
+    .search-wrap input {
+      width: 100%;
+      padding: 0.65rem 1rem 0.65rem 2.4rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface);
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .search-wrap input:focus {
+      border-color: var(--gold-dark);
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.35rem;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .product-thumb {
+      position: relative;
+      aspect-ratio: 4 / 3.4;
+      background-color: var(--bg-sand);
+      overflow: hidden;
+    }
+
+    .product-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .product-card:hover .product-thumb img {
+      transform: scale(1.04);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      background: rgba(20, 17, 15, 0.84);
+      color: var(--gold);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+    }
+
+    .product-body {
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-cat {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--terracotta);
+      margin-bottom: 0.25rem;
+    }
+
+    .product-title {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--text-main);
+      margin-bottom: 0.4rem;
+    }
+
+    .product-desc {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+
+    .product-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+      margin-bottom: 0.85rem;
+    }
+
+    .product-price {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .product-price small {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .product-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.5rem;
+    }
+
+    .btn-sm {
+      padding: 0.58rem 0.9rem;
+      font-size: 0.8rem;
+      border-radius: 10px;
+    }
+
+    .btn-icon {
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+    }
+
+    .catalog-note {
+      margin-top: 1.5rem;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Nationwide 36-States Delivery Section */
+    .delivery-section {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .delivery-section .section-title {
+      color: #FFFFFF;
+    }
+
+    .delivery-section .section-kicker {
+      color: var(--gold);
+    }
+
+    .delivery-section .section-desc {
+      color: rgba(247, 243, 236, 0.76);
+    }
+
+    .delivery-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .delivery-info-card {
+      background-color: var(--bg-dark-soft);
+      border: 1px solid rgba(198, 151, 73, 0.25);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+    }
+
+    .delivery-steps {
+      display: grid;
+      gap: 1.25rem;
+      margin: 1.5rem 0 2rem;
+    }
+
+    .delivery-step {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(198, 151, 73, 0.16);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .delivery-step h4 {
+      font-size: 0.98rem;
+      color: #FFFFFF;
+      margin-bottom: 0.2rem;
+    }
+
+    .delivery-step p {
+      font-size: 0.85rem;
+      color: rgba(247, 243, 236, 0.72);
+    }
+
+    .state-checker {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+    }
+
+    .state-checker label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .state-checker-row {
+      display: flex;
+      gap: 0.6rem;
+    }
+
+    .state-checker select {
+      flex: 1;
+      padding: 0.7rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background-color: #14110F;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .state-result {
+      margin-top: 0.85rem;
+      font-size: 0.86rem;
+      color: #A7E3C1;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .states-wall {
+      background-color: var(--bg-dark-soft);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+    }
+
+    .states-wall-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .states-wall-header h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      color: #FFFFFF;
+    }
+
+    .states-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background-color: rgba(198, 151, 73, 0.2);
+      color: var(--gold);
+    }
+
+    .states-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .state-chip {
+      font-size: 0.78rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: rgba(247, 243, 236, 0.85);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .state-chip:hover,
+    .state-chip.selected {
+      background-color: var(--gold);
+      border-color: var(--gold);
+      color: var(--bg-dark);
+      font-weight: 600;
+    }
+
+    /* About CEO Section */
+    .ceo-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .ceo-card {
+      background: linear-gradient(155deg, #241D18, #14110F);
+      color: var(--text-light);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(198, 151, 73, 0.3);
+    }
+
+    .ceo-monogram {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: rgba(198, 151, 73, 0.12);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .ceo-card blockquote {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.35;
+      font-style: italic;
+      color: #FFFFFF;
+      margin-bottom: 1.5rem;
+    }
+
+    .ceo-identity strong {
+      display: block;
+      font-size: 1.05rem;
+      color: var(--gold);
+      letter-spacing: 0.03em;
+    }
+
+    .ceo-identity span {
+      font-size: 0.84rem;
+      color: rgba(247, 243, 236, 0.72);
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+      margin-top: 1.75rem;
+    }
+
+    .value-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.2rem;
+    }
+
+    .value-item h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: var(--text-main);
+    }
+
+    .value-item p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Visit & Contact Section */
+    .contact-section {
+      background-color: var(--bg-sand);
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .contact-cards {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--bg-sand);
+      color: var(--terracotta);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-card h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-card p,
+    .contact-card a {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .contact-card a:hover {
+      color: var(--terracotta);
+      text-decoration: underline;
+    }
+
+    .hours-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.45rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: rgba(26, 94, 67, 0.12);
+      color: var(--emerald);
+    }
+
+    .inquiry-form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .inquiry-form-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .inquiry-form-card>p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1.35rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--text-main);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 0.95rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-cream);
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold-dark);
+      background-color: #FFFFFF;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--bg-dark);
+      color: rgba(247, 243, 236, 0.78);
+      padding: 3.5rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 2rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand h3 {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      color: #FFFFFF;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-brand p {
+      font-size: 0.86rem;
+      max-width: 34ch;
+      margin-bottom: 1rem;
+    }
+
+    footer h4 {
+      color: var(--gold);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.9rem;
+    }
+
+    footer ul {
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+      font-size: 0.86rem;
+    }
+
+    footer a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+      color: rgba(247, 243, 236, 0.6);
+    }
+
+    /* Order Bag Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 17, 15, 0.55);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(440px, 100vw);
+      height: 100vh;
+      background: var(--surface);
+      z-index: 210;
+      transform: translateX(100%);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -12px 0 40px rgba(0, 0, 0, 0.18);
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-header h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+    }
+
+    .close-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bg-sand);
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .bag-empty {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--text-muted);
+    }
+
+    .bag-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bag-item-info h4 {
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    .bag-item-info span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--bg-sand);
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+    }
+
+    .drawer-footer {
+      padding: 1.25rem 1.5rem;
+      border-top: 1px solid var(--border);
+      background: var(--bg-cream);
+    }
+
+    .bag-total-row {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .bag-disclaimer {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      right: 1.35rem;
+      bottom: 1.35rem;
+      z-index: 100;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.8rem 1.15rem;
+      border-radius: 999px;
+      background-color: #1A7F4B;
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 0.86rem;
+      box-shadow: 0 12px 28px rgba(26, 127, 75, 0.35);
+      transition: transform 0.2s ease;
+    }
+
+    .floating-wa:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 1.5rem;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      z-index: 300;
+      opacity: 0;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .category-pillars {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+
+      .hero-grid,
+      .delivery-grid,
+      .ceo-grid,
+      .contact-grid,
+      .lookbook-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-floating-card {
+        left: 1rem;
+        bottom: 1rem;
+      }
+
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: var(--bg-cream);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 1.25rem;
+        gap: 1rem;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .topbar-links {
+        display: none;
+      }
+
+      .hero-highlights,
+      .values-grid,
+      .form-row,
+      .products-grid,
+      .category-pillars,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .floating-wa span {
+        display: none;
+      }
+
+      .floating-wa {
+        padding: 0.85rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-item">
+        <span>📍 Dokaje Street, Narayi, Kaduna</span>
+        <span>•</span>
+        <span><strong>Nationwide Delivery:</strong> All 36 States in Nigeria</span>
+      </div>
+      <div class="topbar-links">
+        <a href="tel:07010193167">📞 07010193167</a>
+        <a href="tel:09132277066">📞 09132277066</a>
+        <span>🕒 Mon – Sun: 8:00 AM – 9:00 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">M</div>
+        <div class="brand-text">
+          <span class="brand-name">MIJORA'S COLLECTION</span>
+          <span class="brand-sub">Kaduna • Nationwide Nigeria</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#catalog">Shop Catalog</a></li>
+        <li><a href="#delivery">36-State Delivery</a></li>
+        <li><a href="#about">CEO &amp; Story</a></li>
+        <li><a href="#contact">Contact &amp; Visit</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="bag-btn" id="openBagBtn" aria-label="Open order bag">
+          <span>🛍️ Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="status-dot" id="openDot"></span>
+            <span id="openStatusText">Open Daily • Mon – Sun, 8:00 AM – 9:00 PM</span>
+          </div>
+          <h1>Curated Style for Every Occasion, <em>Delivered Nationwide.</em></h1>
+          <p class="hero-lead">
+            Welcome to <strong>MIJORA'S COLLECTION</strong> — your trusted fashion destination on
+            <strong>Dokaje Street, Narayi, Kaduna</strong>. Explore authentic wrappers, crisp packet shirts,
+            clothes, t-shirts, trousers, wrist watches, caps, slides, shoes, and bags shipped directly to all <strong>36
+              states in Nigeria</strong>.
+          </p>
+          <div class="hero-ctas">
+            <a href="#catalog" class="btn btn-primary">Explore All 10 Collections</a>
+            <a href="https://wa.me/2347010193167?text=Hello%20MIJORA'S%20COLLECTION!%20I%20would%20like%20to%20place%20an%20order."
+              target="_blank" rel="noopener" class="btn btn-whatsapp">
+              💬 Order on WhatsApp (07010193167)
+            </a>
+            <a href="tel:09132277066" class="btn btn-outline">📞 Call 09132277066</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-box">
+              <strong>10 Categories</strong>
+              <span>Apparel, Wrappers, Footwear &amp; Accessories</span>
+            </div>
+            <div class="highlight-box">
+              <strong>36 States</strong>
+              <span>Reliable Nationwide Delivery Across Nigeria</span>
+            </div>
+            <div class="highlight-box">
+              <strong>7 Days / Week</strong>
+              <span>Open Mon – Sun from 8:00 AM to 9:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-card">
+            <img src="images/hero-fashion.jpg"
+              alt="MIJORA'S COLLECTION luxury fashion display featuring wrappers, shirts, leather bag, and wrist watch" />
+          </div>
+          <div class="hero-floating-card">
+            <div class="label">Flagship Boutique</div>
+            <p>Dokaje Street, Narayi, Kaduna</p>
+            <small>CEO: Miracle Joshua • Walk-ins &amp; Nationwide Dispatch</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 Collections Overview -->
+    <section id="collections" class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Our 10 Signature Departments</div>
+            <h2 class="section-title">Everything You Need to Dress Sharp</h2>
+          </div>
+          <p class="section-desc">
+            Click any category below to filter our catalog and start building your order bag for pickup in Narayi,
+            Kaduna or nationwide doorstep delivery.
+          </p>
+        </div>
+
+        <div class="category-pillars" id="categoryPillars">
+          <!-- Populated dynamically from the 10 categories -->
+        </div>
+
+        <div class="lookbook-grid">
+          <div class="lookbook-card">
+            <img src="images/apparel-wrappers.jpg"
+              alt="Vibrant African wrappers, packet shirts, t-shirts, and trousers" />
+            <div class="lookbook-overlay">
+              <span>Apparel &amp; Heritage Fabrics</span>
+              <h4>Wrappers, Clothes, Packet Shirts, T-Shirts &amp; Trousers</h4>
+            </div>
+          </div>
+          <div class="lookbook-card">
+            <img src="images/footwear-caps.jpg" alt="Designer shoes, slides, and structured caps" />
+            <div class="lookbook-overlay">
+              <span>Footwear &amp; Headwear</span>
+              <h4>Shoes, Everyday Slides &amp; Statement Caps</h4>
+            </div>
+          </div>
+          <div class="lookbook-card">
+            <img src="images/watches-bags.jpg" alt="Luxury wrist watches and leather bags" />
+            <div class="lookbook-overlay">
+              <span>Finishing Touches</span>
+              <h4>Luxury Wrist Watches &amp; Structured Bags</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Product Catalog -->
+    <section id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Curated Inventory</div>
+            <h2 class="section-title">Browse MIJORA'S Catalog</h2>
+          </div>
+          <p class="section-desc">
+            Add items to your order bag to send a complete order list straight to our WhatsApp line
+            (<strong>07010193167</strong>), or order any single item immediately.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-pills" id="filterPills">
+            <!-- Filter buttons inserted by JS -->
+          </div>
+          <div class="search-wrap">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8" />
+              <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
+            </svg>
+            <input type="text" id="catalogSearch" placeholder="Search wrappers, packet shirts, watches..."
+              aria-label="Search catalog" />
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Product cards inserted by JS -->
+        </div>
+
+        <p class="catalog-note">
+          Prices shown are indicative starting rates. Chat with us on WhatsApp (<strong>07010193167</strong>) or call
+          <strong>09132277066</strong> for latest stock, wholesale bundles, colors, and sizes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Nationwide Delivery to All 36 States -->
+    <section id="delivery" class="delivery-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Fast &amp; Verified Logistics</div>
+            <h2 class="section-title">Nationwide Delivery to All 36 States in Nigeria</h2>
+          </div>
+          <p class="section-desc">
+            Whether you are right here in Kaduna or ordering from Lagos, Abuja, Port Harcourt, Enugu, Kano, or anywhere
+            across the 36 states, we pack and dispatch safely.
+          </p>
+        </div>
+
+        <div class="delivery-grid">
+          <div class="delivery-info-card">
+            <h3 style="font-family: var(--font-display); font-size: 1.75rem; color: #FFFFFF;">How Ordering &amp;
+              Dispatch Works</h3>
+            <div class="delivery-steps">
+              <div class="delivery-step">
+                <div class="step-num">1</div>
+                <div>
+                  <h4>Select Your Items or Send a Request</h4>
+                  <p>Pick your preferred clothes, wrappers, watches, caps, packet shirts, t-shirts, slides, shoes,
+                    trousers, or bags from our catalog.</p>
+                </div>
+              </div>
+              <div class="delivery-step">
+                <div class="step-num">2</div>
+                <div>
+                  <h4>Confirm Stock &amp; Size via WhatsApp or Call</h4>
+                  <p>Message <strong>07010193167</strong> on WhatsApp (or call <strong>07010193167</strong> /
+                    <strong>09132277066</strong>) to verify color, size, and delivery fee for your state.</p>
+                </div>
+              </div>
+              <div class="delivery-step">
+                <div class="step-num">3</div>
+                <div>
+                  <h4>Swift Dispatch from Narayi, Kaduna</h4>
+                  <p>Same-day delivery within Kaduna and trusted express park/courier shipping to all 36 states in
+                    Nigeria.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="state-checker">
+              <label for="stateSelect">Check Delivery Availability for Your State</label>
+              <div class="state-checker-row">
+                <select id="stateSelect">
+                  <option value="">-- Select any Nigerian State --</option>
+                </select>
+                <a id="stateOrderBtn"
+                  href="https://wa.me/2347010193167?text=Hello%20MIJORA'S%20COLLECTION!%20I%20want%20to%20inquire%20about%20nationwide%20delivery."
+                  target="_blank" rel="noopener" class="btn btn-gold btn-sm">Ask Rate</a>
+              </div>
+              <div class="state-result" id="stateResult">
+                ✅ We deliver from Dokaje Street, Narayi, Kaduna to all 36 states &amp; FCT.
+              </div>
+            </div>
+          </div>
+
+          <div class="states-wall">
+            <div class="states-wall-header">
+              <h3>All 36 Nigerian States Covered</h3>
+              <span class="states-badge">36 States + FCT</span>
+            </div>
+            <div class="states-chips" id="statesChips">
+              <!-- All 36 states + FCT rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About CEO & Brand Promise -->
+    <section id="about">
+      <div class="container ceo-grid">
+        <div class="ceo-card">
+          <div class="ceo-monogram">MJ</div>
+          <blockquote>
+            "At MIJORA'S COLLECTION, quality is personal. Whether it's a sharp packet shirt for Monday morning, a
+            vibrant wrapper for a celebration, or a timepiece that completes your look, we deliver excellence to every
+            doorstep in Nigeria."
+          </blockquote>
+          <div class="ceo-identity">
+            <strong>Miracle Joshua</strong>
+            <span>CEO &amp; Founder, MIJORA'S COLLECTION</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-kicker">Leadership &amp; Quality Promise</div>
+          <h2 class="section-title" style="margin-bottom: 1rem;">Built on Trust, Style &amp; Everyday Affordability</h2>
+          <p class="section-desc" style="max-width: none;">
+            Founded and led by CEO <strong>Miracle Joshua</strong>, MIJORA'S COLLECTION serves walk-in shoppers at
+            <strong>Dokaje Street, Narayi, Kaduna</strong> and online customers nationwide. Every piece—from crisp
+            formal packet shirts and breathable t-shirts to authentic wrappers, tailored trousers, sturdy shoes,
+            comfortable slides, caps, wrist watches, and stylish bags—is hand-selected for lasting value.
+          </p>
+
+          <div class="values-grid">
+            <div class="value-item">
+              <h4>✨ Authentic Fabrics &amp; Finish</h4>
+              <p>Carefully inspected wrappers, crisp packet shirts, and durable accessories built to stand out.</p>
+            </div>
+            <div class="value-item">
+              <h4>🚚 36-State Reach</h4>
+              <p>Securely packaged orders dispatched daily from Kaduna to every state across Nigeria.</p>
+            </div>
+            <div class="value-item">
+              <h4>📞 Direct Personal Service</h4>
+              <p>Talk directly with our team on <strong>07010193167</strong> or <strong>09132277066</strong>.</p>
+            </div>
+            <div class="value-item">
+              <h4>🕒 Open 7 Days a Week</h4>
+              <p>Available Monday through Sunday from <strong>8:00 AM to 9:00 PM</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Visit or Reach Out</div>
+            <h2 class="section-title">Shop In-Store or Order From Anywhere</h2>
+          </div>
+          <p class="section-desc">
+            Visit us in Narayi, Kaduna any day of the week or send us a direct WhatsApp message to place an order.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h3>Store Location</h3>
+                <p><strong>Dokaje Street, Narayi, Kaduna</strong><br />Kaduna State, Nigeria</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h3>Contact Lines (Calls)</h3>
+                <p>
+                  Primary Line: <a href="tel:07010193167"><strong>07010193167</strong></a><br />
+                  Secondary Line: <a href="tel:09132277066"><strong>09132277066</strong></a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">💬</div>
+              <div>
+                <h3>WhatsApp Order Desk</h3>
+                <p>
+                  Chat &amp; send product photos directly on WhatsApp:<br />
+                  <a href="https://wa.me/2347010193167?text=Hello%20MIJORA'S%20COLLECTION!%20I%20would%20like%20to%20make%20an%20inquiry."
+                    target="_blank" rel="noopener"><strong>07010193167 (Click to Chat)</strong></a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">🕒</div>
+              <div>
+                <h3>Opening Hours</h3>
+                <p><strong>Monday – Sunday: 8:00 AM – 9:00 PM</strong></p>
+                <div class="hours-badge" id="contactHoursBadge">Checking current store hours...</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-form-card">
+            <h3>Quick WhatsApp Order / Inquiry</h3>
+            <p>Fill in what you are looking for and click send—it opens a pre-filled WhatsApp message to
+              <strong>07010193167</strong>.</p>
+            <form id="quickInquiryForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inqName">Your Name</label>
+                  <input type="text" id="inqName" placeholder="e.g. Chinedu / Amina" required />
+                </div>
+                <div class="form-group">
+                  <label for="inqPhone">Your Phone Number</label>
+                  <input type="tel" id="inqPhone" placeholder="e.g. 080..." required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inqCategory">Category</label>
+                  <select id="inqCategory">
+                    <option value="Clothes">Clothes</option>
+                    <option value="Wrappers">Wrappers</option>
+                    <option value="Wrist Watches">Wrist Watches</option>
+                    <option value="Caps">Caps</option>
+                    <option value="T-Shirts">T-Shirts</option>
+                    <option value="Packet Shirts">Packet Shirts</option>
+                    <option value="Slides">Slides</option>
+                    <option value="Shoes">Shoes</option>
+                    <option value="Trousers">Trousers</option>
+                    <option value="Bags">Bags</option>
+                    <option value="Multiple Items">Multiple Items</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="inqState">Delivery State</label>
+                  <select id="inqState"></select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="inqMessage">Item Details (Size, Color, Quantity)</label>
+                <textarea id="inqMessage" rows="3" placeholder="Tell us the style, size, or quantity you need..."
+                  required></textarea>
+              </div>
+              <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+                💬 Send Inquiry via WhatsApp (07010193167)
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>MIJORA'S COLLECTION</h3>
+          <p>
+            Quality clothes, wrappers, wrist watches, caps, t-shirts, packet shirts, slides, shoes, trousers, and bags.
+            Delivering nationwide from Dokaje Street, Narayi, Kaduna to all 36 states in Nigeria.
+          </p>
+          <p style="color: var(--gold); font-weight: 600;">CEO: Miracle Joshua</p>
+        </div>
+
+        <div>
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#catalog" data-jump="Clothes">Clothes &amp; Wrappers</a></li>
+            <li><a href="#catalog" data-jump="Packet Shirts">Packet Shirts &amp; T-Shirts</a></li>
+            <li><a href="#catalog" data-jump="Trousers">Trousers &amp; Caps</a></li>
+            <li><a href="#catalog" data-jump="Shoes">Shoes &amp; Slides</a></li>
+            <li><a href="#catalog" data-jump="Wrist Watches">Wrist Watches &amp; Bags</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Lines</h4>
+          <ul>
+            <li><a href="tel:07010193167">Call: 07010193167</a></li>
+            <li><a href="tel:09132277066">Call: 09132277066</a></li>
+            <li><a href="https://wa.me/2347010193167" target="_blank" rel="noopener">WhatsApp: 07010193167</a></li>
+            <li>Dokaje Street, Narayi, Kaduna</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Business Hours</h4>
+          <ul>
+            <li>Monday – Sunday</li>
+            <li>8:00 AM – 9:00 PM</li>
+            <li>Nationwide Delivery:</li>
+            <li>All 36 States in Nigeria</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear"></span> MIJORA'S COLLECTION. All rights reserved.</span>
+        <span>CEO: Miracle Joshua • Dokaje Street, Narayi, Kaduna</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Order Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="orderDrawer" aria-label="Your Order Bag">
+    <div class="drawer-header">
+      <h3>Your Order Bag</h3>
+      <button class="close-btn" id="closeBagBtn" aria-label="Close order bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="bagBody">
+      <!-- Bag items rendered dynamically -->
+    </div>
+    <div class="drawer-footer">
+      <div class="form-group" style="margin-bottom: 0.75rem;">
+        <label for="bagState">Delivery Destination (36 States + FCT)</label>
+        <select id="bagState"></select>
+      </div>
+      <div class="bag-total-row">
+        <span>Estimated Subtotal</span>
+        <span id="bagSubtotal">₦0</span>
+      </div>
+      <p class="bag-disclaimer">Final total &amp; state delivery fee are confirmed directly via WhatsApp before payment.
+      </p>
+      <button class="btn btn-whatsapp" id="checkoutWaBtn" style="width: 100%; margin-bottom: 0.5rem;">
+        💬 Send Order on WhatsApp (07010193167)
+      </button>
+      <button class="btn btn-outline btn-sm" id="clearBagBtn" style="width: 100%;">
+        Clear Bag
+      </button>
+    </div>
+  </aside>
+
+  <!-- Floating WhatsApp CTA -->
+  <a class="floating-wa"
+    href="https://wa.me/2347010193167?text=Hello%20MIJORA'S%20COLLECTION!%20I%20would%20like%20to%20shop%20with%20you."
+    target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+      <path
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.38.79-.38h.57c.18 0 .43-.07.67.51.24.59.83 2.04.9 2.19.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.08.12.08.7-.16 1.38z" />
+    </svg>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Added to your order bag</div>
+
+  <script>
+    const CATEGORIES = [
+      { name: "Clothes", icon: "👔", desc: "Ready-to-wear outfits, sets, and stylish everyday & occasion apparel." },
+      { name: "Wrappers", icon: "🪡", desc: "Rich Ankara, lace, and ceremonial wrappers in vibrant Nigerian patterns." },
+      { name: "Wrist Watches", icon: "⌚", desc: "Classic gold, steel, and leather-strap timepieces for men & women." },
+      { name: "Caps", icon: "🧢", desc: "Structured streetwear caps, snapbacks, and clean everyday headwear." },
+      { name: "T-Shirts", icon: "👕", desc: "Heavyweight cotton crewnecks, polos, and crisp minimalist tees." },
+      { name: "Packet Shirts", icon: "📦", desc: "Crisp boxed formal & executive long-sleeve and short-sleeve packet shirts." },
+      { name: "Slides", icon: "🩴", desc: "Comfortable cushioned designer slides for effortless daily wear." },
+      { name: "Shoes", icon: "👞", desc: "Polished loafers, sneakers, and smart corporate & casual footwear." },
+      { name: "Trousers", icon: "👖", desc: "Tailored chinos, crisp corporate pants, and durable denim trousers." },
+      { name: "Bags", icon: "👜", desc: "Structured handbags, crossbody bags, backpacks, and travel totes." }
+    ];
+
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Executive Boxed Packet Shirt",
+        category: "Packet Shirts",
+        price: 16500,
+        tag: "Best Seller",
+        desc: "Crisp cotton-blend formal packet shirt with structured collar, ideal for office & Sunday wear.",
+        img: "images/apparel-wrappers.jpg"
+      },
+      {
+        id: 2,
+        name: "Royal Heritage 6-Yard Wrapper",
+        category: "Wrappers",
+        price: 22000,
+        tag: "Authentic",
+        desc: "Vibrant high-grade Nigerian wrapper fabric with rich wax print finish and lasting color.",
+        img: "images/hero-fashion.jpg"
+      },
+      {
+        id: 3,
+        name: "Classic Two-Piece Outfit Set",
+        category: "Clothes",
+        price: 28500,
+        tag: "New Arrival",
+        desc: "Tailored contemporary two-piece attire crafted for sharp casual and smart-evening outings.",
+        img: "images/hero-fashion.jpg"
+      },
+      {
+        id: 4,
+        name: "Chronograph Steel & Gold Watch",
+        category: "Wrist Watches",
+        price: 25000,
+        tag: "Luxury Pick",
+        desc: "Water-resistant precision wrist watch with scratch-resistant face and polished clasp.",
+        img: "images/watches-bags.jpg"
+      },
+      {
+        id: 5,
+        name: "Embroidered Streetwear Cap",
+        category: "Caps",
+        price: 8500,
+        tag: "Popular",
+        desc: "Breathable cotton twill structured cap with adjustable strap and clean finish.",
+        img: "images/footwear-caps.jpg"
+      },
+      {
+        id: 6,
+        name: "Heavyweight Cotton Crew T-Shirt",
+        category: "T-Shirts",
+        price: 11500,
+        tag: "Essential",
+        desc: "Soft 240gsm breathable cotton tee that holds its neckline and shape wash after wash.",
+        img: "images/apparel-wrappers.jpg"
+      },
+      {
+        id: 7,
+        name: "Comfort Cushioned Luxury Slides",
+        category: "Slides",
+        price: 14000,
+        tag: "Daily Favorite",
+        desc: "Ergonomic non-slip sole with wide padded strap for all-day indoor and outdoor comfort.",
+        img: "images/footwear-caps.jpg"
+      },
+      {
+        id: 8,
+        name: "Polished Leather Loafer Shoes",
+        category: "Shoes",
+        price: 34000,
+        tag: "Executive",
+        desc: "Sleek handcrafted-look dress shoes paired equally well with trousers or native wear.",
+        img: "images/footwear-caps.jpg"
+      },
+      {
+        id: 9,
+        name: "Tailored Slim-Fit Chino Trousers",
+        category: "Trousers",
+        price: 17500,
+        tag: "Wardrobe Staple",
+        desc: "Stretch-cotton tailored trousers with clean hem and comfortable all-day fit.",
+        img: "images/apparel-wrappers.jpg"
+      },
+      {
+        id: 10,
+        name: "Structured Cognac Tote & Crossbody Bag",
+        category: "Bags",
+        price: 26500,
+        tag: "Featured",
+        desc: "Spacious structured leather-finish bag with gold hardware and detachable strap.",
+        img: "images/watches-bags.jpg"
+      },
+      {
+        id: 11,
+        name: "Silk-Touch Lace & Wrapper Bundle",
+        category: "Wrappers",
+        price: 38000,
+        tag: "Occasion Ready",
+        desc: "Statement ceremonial wrapper bundle perfect for weddings, owambe, and gifting.",
+        img: "images/apparel-wrappers.jpg"
+      },
+      {
+        id: 12,
+        name: "Leather Strap Dress Wrist Watch",
+        category: "Wrist Watches",
+        price: 19500,
+        tag: "Gift Choice",
+        desc: "Minimalist dial paired with supple stitched leather strap for effortless elegance.",
+        img: "images/watches-bags.jpg"
+      }
+    ];
+
+    const NIGERIAN_STATES = [
+      "Abia", "Adamawa", "Akwa Ibom", "Anambra", "Bauchi", "Bayelsa",
+      "Benue", "Borno", "Cross River", "Delta", "Ebonyi", "Edo",
+      "Ekiti", "Enugu", "Gombe", "Imo", "Jigawa", "Kaduna",
+      "Kano", "Katsina", "Kebbi", "Kogi", "Kwara", "Lagos",
+      "Nasarawa", "Niger", "Ogun", "Ondo", "Osun", "Oyo",
+      "Plateau", "Rivers", "Sokoto", "Taraba", "Yobe", "Zamfara",
+      "FCT - Abuja"
+    ];
+
+    let activeCategory = "All";
+    let bag = [];
+
+    const categoryPillarsEl = document.getElementById("categoryPillars");
+    const filterPillsEl = document.getElementById("filterPills");
+    const productsGridEl = document.getElementById("productsGrid");
+    const catalogSearchEl = document.getElementById("catalogSearch");
+    const statesChipsEl = document.getElementById("statesChips");
+    const stateSelectEl = document.getElementById("stateSelect");
+    const inqStateEl = document.getElementById("inqState");
+    const bagStateEl = document.getElementById("bagState");
+    const stateResultEl = document.getElementById("stateResult");
+    const stateOrderBtnEl = document.getElementById("stateOrderBtn");
+
+    function formatNaira(amount) {
+      return "₦" + amount.toLocaleString("en-NG");
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2400);
+    }
+
+    function renderCategoryPillars() {
+      categoryPillarsEl.innerHTML = CATEGORIES.map(cat => `
+        <button class="pillar-card" onclick="jumpToCategory('${cat.name}')">
+          <div>
+            <div class="pillar-icon">${cat.icon}</div>
+            <h3 style="margin-top: 0.75rem;">${cat.name}</h3>
+            <p style="margin-top: 0.35rem;">${cat.desc}</p>
+          </div>
+          <span class="pillar-link">Browse ${cat.name} &rarr;</span>
+        </button>
+      `).join("");
+    }
+
+    function renderFilterPills() {
+      const allCats = ["All", ...CATEGORIES.map(c => c.name)];
+      filterPillsEl.innerHTML = allCats.map(cat => `
+        <button class="filter-pill ${activeCategory === cat ? "active" : ""}" onclick="setCategory('${cat}')">
+          ${cat}
+        </button>
+      `).join("");
+    }
+
+    function renderProducts() {
+      const query = catalogSearchEl.value.trim().toLowerCase();
+      const filtered = PRODUCTS.filter(p => {
+        const matchesCat = activeCategory === "All" || p.category === activeCategory;
+        const matchesQuery = !query ||
+          p.name.toLowerCase().includes(query) ||
+          p.category.toLowerCase().includes(query) ||
+          p.desc.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        productsGridEl.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 3rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);">
+            <h3 style="font-family: var(--font-display); font-size: 1.6rem;">No matching items found</h3>
+            <p style="color: var(--text-muted); margin: 0.5rem 0 1rem;">Looking for something specific? Message us directly on WhatsApp and we will send live pictures from our Kaduna store.</p>
+            <a href="https://wa.me/2347010193167?text=Hello%20MIJORA'S%20COLLECTION!%20I%20am%20looking%20for%20an%20item." target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Ask on WhatsApp (07010193167)</a>
+          </div>
+        `;
+        return;
+      }
+
+      productsGridEl.innerHTML = filtered.map(p => {
+        const waText = encodeURIComponent(`Hello MIJORA'S COLLECTION! I want to order: ${p.name} (${p.category}) — starting from ${formatNaira(p.price)}.`);
+        return `
+          <article class="product-card">
+            <div class="product-thumb">
+              <img src="${p.img}" alt="${p.name}" loading="lazy" />
+              <span class="product-tag">${p.tag}</span>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">${p.category}</div>
+              <h3 class="product-title">${p.name}</h3>
+              <p class="product-desc">${p.desc}</p>
+              <div class="product-meta">
+                <div class="product-price">
+                  ${formatNaira(p.price)}
+                  <small>Starting price</small>
+                </div>
+                <span style="font-size: 0.75rem; color: var(--emerald); font-weight: 600;">In Stock</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-primary btn-sm" onclick="addToBag(${p.id})">+ Add to Bag</button>
+                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/2347010193167?text=${waText}" target="_blank" rel="noopener" title="Order directly on WhatsApp" aria-label="Order ${p.name} on WhatsApp">
+                  💬
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    window.setCategory = function (cat) {
+      activeCategory = cat;
+      renderFilterPills();
+      renderProducts();
+    };
+
+    window.jumpToCategory = function (cat) {
+      setCategory(cat);
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+    };
+
+    window.addToBag = function (productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      const existing = bag.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        bag.push({ ...product, qty: 1 });
+      }
+      updateBagUI();
+      showToast(`Added "${product.name}" to your order bag`);
+    };
+
+    window.changeQty = function (productId, delta) {
+      const idx = bag.findIndex(i => i.id === productId);
+      if (idx === -1) return;
+      bag[idx].qty += delta;
+      if (bag[idx].qty <= 0) {
+        bag.splice(idx, 1);
+      }
+      updateBagUI();
+    };
+
+    function updateBagUI() {
+      const totalCount = bag.reduce((sum, i) => sum + i.qty, 0);
+      const subtotal = bag.reduce((sum, i) => sum + i.price * i.qty, 0);
+      document.getElementById("bagCount").textContent = totalCount;
+      document.getElementById("bagSubtotal").textContent = formatNaira(subtotal);
+
+      const bagBody = document.getElementById("bagBody");
+      if (bag.length === 0) {
+        bagBody.innerHTML = `
+          <div class="bag-empty">
+            <p style="font-size: 2rem; margin-bottom: 0.5rem;">🛍️</p>
+            <p><strong>Your order bag is empty</strong></p>
+            <p style="font-size: 0.84rem; margin-top: 0.35rem;">Add clothes, wrappers, watches, caps, packet shirts, slides, shoes, trousers, or bags to build your WhatsApp order.</p>
+          </div>
+        `;
+        return;
+      }
+
+      bagBody.innerHTML = bag.map(item => `
+        <div class="bag-item">
+          <div class="bag-item-info">
+            <h4>${item.name}</h4>
+            <span>${item.category} • ${formatNaira(item.price)}</span>
+          </div>
+          <div class="qty-controls">
+            <button class="qty-btn" onclick="changeQty(${item.id}, -1)" aria-label="Decrease quantity">-</button>
+            <strong style="min-width: 20px; text-align: center;">${item.qty}</strong>
+            <button class="qty-btn" onclick="changeQty(${item.id}, 1)" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function populateStates() {
+      const optionsHtml = NIGERIAN_STATES.map(s => `<option value="${s}" ${s === "Kaduna" ? "selected" : ""}>${s}</option>`).join("");
+      stateSelectEl.innerHTML = `<option value="">-- Choose your state --</option>` + NIGERIAN_STATES.map(s => `<option value="${s}">${s}</option>`).join("");
+      inqStateEl.innerHTML = optionsHtml;
+      bagStateEl.innerHTML = optionsHtml;
+
+      statesChipsEl.innerHTML = NIGERIAN_STATES.map(s => `
+        <button type="button" class="state-chip ${s === "Kaduna" ? "selected" : ""}" onclick="selectStateChip('${s}', this)">${s}</button>
+      `).join("");
+    }
+
+    window.selectStateChip = function (stateName, btnEl) {
+      document.querySelectorAll(".state-chip").forEach(el => el.classList.remove("selected"));
+      btnEl.classList.add("selected");
+      stateSelectEl.value = stateName;
+      updateStateMessage(stateName);
+    };
+
+    function updateStateMessage(stateName) {
+      if (!stateName) {
+        stateResultEl.textContent = "✅ We deliver from Dokaje Street, Narayi, Kaduna to all 36 states & FCT.";
+        stateOrderBtnEl.href = "https://wa.me/2347010193167?text=" + encodeURIComponent("Hello MIJORA'S COLLECTION! I want to inquire about nationwide delivery.");
+        return;
+      }
+      const isKaduna = stateName === "Kaduna";
+      stateResultEl.textContent = isKaduna
+        ? "✅ Kaduna State: Same-day doorstep delivery or walk-in pickup at Dokaje Street, Narayi, Kaduna!"
+        : `✅ ${stateName} State Covered: Fast nationwide dispatch from Kaduna (1–3 business days via trusted courier/park).`;
+      stateOrderBtnEl.href = "https://wa.me/2347010193167?text=" + encodeURIComponent(`Hello MIJORA'S COLLECTION! I want to order with delivery to ${stateName}.`);
+    }
+
+    stateSelectEl.addEventListener("change", (e) => {
+      const val = e.target.value;
+      updateStateMessage(val);
+      document.querySelectorAll(".state-chip").forEach(chip => {
+        chip.classList.toggle("selected", chip.textContent === val);
+      });
+    });
+
+    // Drawer Controls
+    const drawer = document.getElementById("orderDrawer");
+    const backdrop = document.getElementById("drawerBackdrop");
+
+    function openDrawer() {
+      drawer.classList.add("open");
+      backdrop.classList.add("open");
+    }
+
+    function closeDrawer() {
+      drawer.classList.remove("open");
+      backdrop.classList.remove("open");
+    }
+
+    document.getElementById("openBagBtn").addEventListener("click", openDrawer);
+    document.getElementById("closeBagBtn").addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", closeDrawer);
+
+    document.getElementById("clearBagBtn").addEventListener("click", () => {
+      bag = [];
+      updateBagUI();
+      showToast("Order bag cleared");
+    });
+
+    document.getElementById("checkoutWaBtn").addEventListener("click", () => {
+      if (bag.length === 0) {
+        showToast("Please add at least one item to your bag first.");
+        return;
+      }
+      const destState = bagStateEl.value || "Nigeria";
+      const lines = bag.map(i => `• ${i.qty}x ${i.name} (${i.category}) — ${formatNaira(i.price * i.qty)}`);
+      const total = bag.reduce((s, i) => s + i.price * i.qty, 0);
+      const message = [
+        "Hello MIJORA'S COLLECTION! I'd like to place an order:",
+        "",
+        ...lines,
+        "",
+        `Estimated Subtotal: ${formatNaira(total)}`,
+        `Delivery State: ${destState}`,
+        "",
+        "Please confirm availability and total with delivery."
+      ].join("\n");
+      window.open(`https://wa.me/2347010193167?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+    });
+
+    // Quick Inquiry Form -> WhatsApp
+    document.getElementById("quickInquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("inqName").value.trim();
+      const phone = document.getElementById("inqPhone").value.trim();
+      const category = document.getElementById("inqCategory").value;
+      const state = document.getElementById("inqState").value;
+      const details = document.getElementById("inqMessage").value.trim();
+
+      const msg = [
+        "Hello MIJORA'S COLLECTION!",
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Category: ${category}`,
+        `Delivery State: ${state}`,
+        `Details: ${details}`
+      ].join("\n");
+
+      window.open(`https://wa.me/2347010193167?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    });
+
+    // Footer Jump Links
+    document.querySelectorAll("footer [data-jump]").forEach(link => {
+      link.addEventListener("click", () => {
+        const cat = link.getAttribute("data-jump");
+        setCategory(cat);
+      });
+    });
+
+    // Mobile Nav Toggle
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const navLinks = document.getElementById("navLinks");
+    mobileMenuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    // Live Store Hours Status (WAT / Local Browser Time: Mon-Sun 8 AM - 9 PM)
+    function updateOpenStatus() {
+      const now = new Date();
+      const hour = now.getHours();
+      const isOpen = hour >= 8 && hour < 21;
+      const badge = document.getElementById("contactHoursBadge");
+      const dot = document.getElementById("openDot");
+      const statusText = document.getElementById("openStatusText");
+
+      if (isOpen) {
+        badge.textContent = "● Open Now until 9:00 PM";
+        badge.style.background = "rgba(26, 94, 67, 0.12)";
+        badge.style.color = "#1A5E43";
+        dot.style.backgroundColor = "#1A5E43";
+        statusText.textContent = "Open Now • Mon – Sun, 8:00 AM – 9:00 PM";
+      } else {
+        badge.textContent = "● Closed Now • Opens at 8:00 AM (WhatsApp orders accepted 24/7)";
+        badge.style.background = "rgba(140, 74, 39, 0.12)";
+        badge.style.color = "#8C4A27";
+        dot.style.backgroundColor = "#C69749";
+        statusText.textContent = "Mon – Sun, 8:00 AM – 9:00 PM • Send WhatsApp Order Anytime";
+      }
+    }
+
+    // Search Input Listener
+    catalogSearchEl.addEventListener("input", renderProducts);
+
+    // Initialize
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
+    renderCategoryPillars();
+    renderFilterPills();
+    renderProducts();
+    populateStates();
+    updateBagUI();
+    updateOpenStatus();
+  </script>
+</body>
+
+</html>
